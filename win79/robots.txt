@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gamewin79.co.com/sitemap.xml
