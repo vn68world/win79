@@ -28,7 +28,7 @@ article ol,article ul{padding-left:1.6rem;margin:18px 0;color:#eadfee}article li
 /* Two-column editorial cards, scoped to the Hướng Dẫn page. */
 .guide-blog-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
   margin: 28px 0 40px;
 }
@@ -97,7 +97,13 @@ article ol,article ul{padding-left:1.6rem;margin:18px 0;color:#eadfee}article li
 
 @media (max-width: 700px) {
   .guide-blog-grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
   }
+  .guide-blog-grid .article-card-copy { padding: 12px; }
+  .guide-blog-grid .article-card h2 { font-size: 1rem; }
+}
+
+@media (min-width: 701px) and (max-width: 1000px) {
+  .guide-blog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
